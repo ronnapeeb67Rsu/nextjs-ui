@@ -1,0 +1,10 @@
+Body{
+    background-color: beige;
+}
+
+.box{
+    border: 2px solid black;
+    width: 200px;
+    margin: 10px;
+    padding: 10px;
+}
